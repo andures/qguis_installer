@@ -1,0 +1,15 @@
+[general]
+name=GitHub Plugin Installer
+qgisMinimumVersion=4.0
+description=Install QGIS plugins directly from a GitHub Release URL
+about=Paste a GitHub repository or release URL and the plugin downloads and installs automatically, replacing the manual download-ZIP-install workflow.
+version=0.1.0
+author=Andre
+email=andrescarias1@gmail.com
+repository=https://github.com/TBD/qguis_installer
+tracker=https://github.com/TBD/qguis_installer/issues
+tags=install,github,plugin,tools
+category=Plugins
+icon=resources/icons/icon.png
+experimental=True
+deprecated=False
